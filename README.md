@@ -61,6 +61,8 @@ Thresholds, API versions and prices change. Check every figure against the curre
 
 ## Errata and questions
 
+**Correction, 24 December 2026.** Pages 57, 62, 117 and 118: the sample code saves the event first, then does the work outside that transaction. If the work fails once, every retry is skipped. Save the event and do the work in the same transaction. Page 80: a refund after an early fraud warning can avoid the dispute, but Visa still counts the warning.
+
 Open an issue. Corrections with a primary source attached are especially welcome and go into the next edition.
 
 ## Work with me
